@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "python-coverage-xml-summary"
+version = "1.0.0"
+description = "Summarize Cobertura coverage XML with threshold exit codes"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.scripts]
+coverage-xml-summary = "coverage_xml_summary:main"
+
+[tool.setuptools]
+py-modules = ["coverage_xml_summary"]
